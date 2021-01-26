@@ -1,4 +1,4 @@
-[<img src="copy_crl_logo" alt="NEU" width="250">](home)
+[<img src="copy_crl_logo" alt="CRL" width="250">](home)
 
 
 
