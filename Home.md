@@ -8,13 +8,17 @@ Purpose:
 * to set standards 
 
 
-*An every day place*
+**An every day place**
+
 You have a routine that your collaborators need to re-use over and over again? Share it on a wiki. You just wrote someone an email with a long set of instructions and you are certain that this would be invaluable for future / current lab members? Share it on a wiki. You have just found a valuable tool on the web, or a NIH guide, and you want others to try? Share on a wiki. Don't let valuable things get lost in emails. 
 
-*Reproducibility* - github and docker. 
+**Reproducibility** 
+
+Github and Docker. 
 We will publish guides and cheatsheets on how to use github and docker tools for your projects to ensure that everybody in the lab is well versed. We will create guidelines to ensure that the code written at CRL is easily re-used by future members, collaborators and those that use your algorithms - readme files, dependencies, tutorials and example data are a _must_. 
 
-*Visibility*
+**Visibility**
+
 We will teach you how to create github pages such as [this one](https://vsitzmann.github.io/siren/) or [this one](https://github.com/SanketD92/CT-Image-Reconstruction) for your future projects in as little as 30mins. No knowledge of HTML / CSS / Javascript required. 
 
 
