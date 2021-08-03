@@ -9,6 +9,7 @@ Purpose:
 
 
 *_An every day place_*
+
 You have a routine that your collaborators need to re-use over and over again? Share it on a wiki. You just wrote someone an email with a long set of instructions and you are certain that this would be invaluable for future / current lab members? Share it on a wiki. You have just found a valuable tool on the web, or a NIH guide, and you want others to try? Share on a wiki. Don't let valuable things get lost in emails. 
 
 *_Reproducibility_* 
