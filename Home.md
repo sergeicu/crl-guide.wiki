@@ -25,7 +25,7 @@ Welcome!
 
 This wiki is aimed to be your one-stop shop for information to thrive at CRL. To navigate this wiki - use links below, use the sidebar or use the searchbox at the top left corner (see [this](https://blog.github.com/2016-08-08-search-wiki-pages/)).
 
-This wiki is under **active development**. Please help us by contributing what you feel is missing. It is only by joint effort that we could make this work. Editing this wiki is _super easy_ and should take 10mins max to learn. We made a special guide for you here. 
+This wiki is under **active development**. Please help us by contributing what you feel is missing. It is only by joint effort that we could make this work. Editing this wiki is _super easy_ and should take 10mins max to learn. <!--- We made a special guide for you here.-->
 
 Moreover, you will learn how to contribute to Wiki and use advanced Github features - which is very valuable for your own research projects down the line. E.g. you could create project pages like [this](https://vsitzmann.github.io/siren/) or [this](https://github.com/SanketD92/CT-Image-Reconstruction) - without any knowledge of HTML / CSS / Javascript. Imagine the impact this could have on your research? 
 
