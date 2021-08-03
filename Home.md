@@ -55,7 +55,7 @@ This wiki is written with 'markdown' - a markup language that takes 5 mins to le
 
 The quickest way to learn - play with Markdown in real time [here](https://stackedit.io/app#)
 
-And here are the basics: 
+Basics: 
 
 To edit _this_ page - click 'edit' button in the top right (note - you must be added to this repository first - email Serge). 
 
@@ -70,8 +70,6 @@ Use a single \* symbol for bullet points, or use numbers for numbered lists.
 Add \[subpage name\]\(subpage link\) to create a link to a new subpage that you had just created. 
 
 Add \[link from the same page\]\(#\Heading name\) to create a hyperlink to a heading on this page. 
-
-e.g. * [Welcome!](#welcome!)
 
 Add \[link\]\(www.webpage.com\) to create a [link](www.github.com). 
 
