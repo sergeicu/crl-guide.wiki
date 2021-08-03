@@ -9,7 +9,7 @@ Purpose:
 
 
 Every day place. 
-You found a link on web - share it as a wiki if you want people to keep accessing it (and then send an email with that link). 
+You found a valuable NIH guide or toolbox on the web? Share it on a wiki page if you want CRL members to keep accessing it. 
 
 Reproducibility and Visibility - github and docker. 
 
@@ -27,7 +27,7 @@ This wiki is aimed to be your one-stop shop for information to thrive at CRL. To
 
 This wiki is under **active development**. Please help us by contributing what you feel is missing. It is only by joint effort that we could make this work. Editing this wiki is _super easy_ and should take 10mins max to learn. We made a special guide for you here. 
 
-Moreover, you will learn how to contribute to Wiki and use advanced Github features - which is really cool! 
+Moreover, you will learn how to contribute to Wiki and use advanced Github features - which is very valuable for your own research projects down the line. E.g. you could create project pages like [this](https://vsitzmann.github.io/siren/) or [this](https://github.com/SanketD92/CT-Image-Reconstruction) - without any knowledge of HTML / CSS / Javascript. Imagine the impact this could have on your research? 
 
 Most of all - do *not* be afraid of breaking something! Github allows us to roll back any changes by looking at commit history! And we will always help! 
 
@@ -54,7 +54,7 @@ Most of all - do *not* be afraid of breaking something! Github allows us to roll
 ## How To Help Us 
 
 
-To edit a page - click edit on top right. 
+To edit a page - click edit on top right (note - you must be added to this repository - email Serge). 
 
 To create new page - 
 
