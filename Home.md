@@ -12,7 +12,7 @@ Purpose:
 
 *_Reproducibility_* - Github and Docker. We will publish guides and cheatsheets on how to use github and docker tools for your projects to ensure that everybody in the lab is well versed. We will create guidelines to ensure that the code written at CRL is easily re-used by future members, collaborators and those that use your algorithms - readme files, dependencies, tutorials and example data are a _must_. 
 
-*_Visibility_* - We will teach you how to create github pages such as [this one](https://vsitzmann.github.io/siren/) or [this one](https://github.com/SanketD92/CT-Image-Reconstruction) for your future projects in as little as 30mins. No knowledge of HTML / CSS / Javascript required. 
+*_Visibility_* - We will teach you how to create github pages to create pages such as [this one](https://vsitzmann.github.io/siren/) or [this one](https://github.com/SanketD92/CT-Image-Reconstruction) for your future projects in as little as 30mins. No knowledge of HTML / CSS / Javascript required. 
 
 
 ----------
