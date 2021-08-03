@@ -51,28 +51,37 @@ Most of all - do *not* be afraid of breaking something! Github allows us to roll
 * [Confluence](confluence)
 * [Need More Help?](morehelp)
 
-## How To Help Us 
+## How to Help Us 
 
 
-To edit a page - click edit on top right (note - you must be added to this repository - email Serge). 
 
-To create new page - 
+## Quick Guide to Github Wiki
 
-To create a link to new page - 
+This wiki is written with 'markdown' - a markup language that takes 5 mins to learn (yes, 5mins). 
 
-To create heading - use \# or \#\# or \#\#\#, etc in descending order 
+The quickest way to learn - play with Markdown in real time [here](https://stackedit.io/app#)
 
-Wrap words in  \* for *bold*, or in \_ for _italic_ 
+And here are the basics: 
 
-Put a single \* to create bullet points, or simply type numbers. 
+To edit _this_ page - click 'edit' button in the top right (note - you must be added to this repository first - email Serge). 
 
-Add \[subpage\]\(\) to create a link to subpage. 
+To add your own new page to this wiki - click 'new page' in the top right. Then link it to this document (see 'how to create a link' below). 
 
-Add \[same sage link\]\(#\Heading\) to link to heading. 
+To create headings - use \# or \#\# or \#\#\# symbols in descending order 
 
-* [Welcome!](#welcome!)
+Use \* for *bold* and \_ for _italic_ 
+
+Use a single \* symbol for bullet points, or use numbers for numbered lists. 
+
+Add \[subpage name\]\(subpage link\) to create a link to a new subpage that you had just created. 
+
+Add \[link from the same page\]\(#\Heading name\) to create a hyperlink to a heading on this page. 
+
+e.g. * [Welcome!](#welcome!)
 
 Add \[link\]\(www.webpage.com\) to create a [link](www.github.com). 
+
+Learn more [here](https://www.markdownguide.org/cheat-sheet/), [here](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) and [here](https://guides.github.com/features/mastering-markdown/). 
 
 
 
