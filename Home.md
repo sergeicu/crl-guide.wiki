@@ -8,7 +8,7 @@ Purpose:
 * to set standards 
 
 
-Every day place. 
+An every day place. 
 You found a valuable NIH guide or toolbox on the web? Share it on a wiki page if you want CRL members to keep accessing it. 
 
 Reproducibility and Visibility - github and docker. 
