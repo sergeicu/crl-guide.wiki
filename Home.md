@@ -1,3 +1,4 @@
+
 # CRL Guide
 
 
@@ -8,11 +9,11 @@ Purpose:
 * to set standards 
 
 
-*_An every day place_* - You have a routine that your collaborators need to re-use over and over again? Share it on a wiki. You just wrote someone an email with a long set of instructions and you are certain that this would be invaluable for future / current lab members? Share it on a wiki. You have just found a valuable tool on the web, or a NIH guide, and you want others to try? Share on a wiki. Don't let valuable things get lost in emails. 
+*_An every day place_* - You have a routine that your collaborators need to re-use over and over again? Share it on a wiki. You just wrote someone an email with a long set of instructions and you are certain that this would be invaluable for future / current lab members? Share it on a wiki. Don't let valuable things get lost in emails. 
 
 *_Reproducibility_* - Github and Docker. We will publish guides and cheatsheets on how to use github and docker tools for your projects to ensure that everybody in the lab is well versed. We will create guidelines to ensure that the code written at CRL is easily re-used by future members, collaborators and those that use your algorithms - readme files, dependencies, tutorials and example data are a _must_. 
 
-*_Visibility_* - We will teach you how to create github pages to create pages such as [this one](https://vsitzmann.github.io/siren/) or [this one](https://github.com/SanketD92/CT-Image-Reconstruction) for your future projects in as little as 30mins. No knowledge of HTML / CSS / Javascript required. 
+*_Visibility_* - We will teach you how to create github pages to create pages such as [this one](https://vsitzmann.github.io/siren/) or [this one](https://github.com/SanketD92/CT-Image-Reconstruction) or [this one]([https://www.cs.cmu.edu/~dsnerf/](https://www.cs.cmu.edu/~dsnerf/)) for your future projects in as little as 30mins. No knowledge of HTML / CSS / Javascript required. 
 
 
 ----------
@@ -54,24 +55,6 @@ Most of all - do *not* be afraid of breaking something! Github allows us to roll
 This wiki is written with 'markdown' - a markup language that takes 5 mins to learn (yes, 5mins). 
 
 The quickest way to learn - play with Markdown in real time [here](https://stackedit.io/app#)
-
-Basics: 
-
-To edit _this_ page - click 'edit' button in the top right (note - you must be added to this repository first - email Serge). 
-
-To add your own new page to this wiki - click 'new page' in the top right. Then link it to this document (see 'how to create a link' below). 
-
-To create headings - use \# or \#\# or \#\#\# symbols in descending order 
-
-Use \* for *bold* and \_ for _italic_ 
-
-Use a single \* symbol for bullet points, or use numbers for numbered lists. 
-
-Add \[subpage name\]\(subpage link\) to create a link to a new subpage that you had just created. 
-
-Add \[link from the same page\]\(#\Heading name\) to create a hyperlink to a heading on this page. 
-
-Add \[link\]\(www.webpage.com\) to create a [link](www.github.com). 
 
 Learn more [here](https://www.markdownguide.org/cheat-sheet/), [here](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) and [here](https://guides.github.com/features/mastering-markdown/). 
 
@@ -119,11 +102,10 @@ TBC
 
 ** _Simon - could you please help populate this subsection?_
 
-## Writing Papers
+## LaTeX templates 
 
-TBC
+_We should re-use LaTeX or Word templates for submissions to common journals and conferences (MRM, Media, TMI, MICCAI, MIDL) that anyone in the lab could use. They can all be stored in private/public CRL github repository._ 
 
-** _Simon - could you please help populate this subsection?_
 
 ## Focus Specific Groups
 
